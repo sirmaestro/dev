@@ -80,3 +80,9 @@ Stashes changes, pulls from either the master or main branch, fetches updates fr
 ```
 /usr/bin/find . -maxdepth 1 -type d -print | parallel --eta 'echo {} && git -C {} stash && (git -C {} rev-parse --verify --quiet master && git -C {} checkout master || git -C {} checkout main) && git -C {} pull && git -C {} fetch -p && git -C {} remote prune origin && for branch in $(git -C {} branch -vv | grep ": gone]" | awk "{print \$1}"); do git -C {} branch -D $branch; done' \;
 ```
+
+# MacOs
+Hide software update notification
+```
+sudo defaults write /Library/Preferences/com.apple.SoftwareUpdate DisableSoftwareUpdateBadging -bool true && notifyutil -p come.apple.SoftwareUpdate.BadgingCountChanged
+```
