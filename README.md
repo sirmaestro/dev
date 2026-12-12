@@ -84,5 +84,5 @@ Stashes changes, pulls from either the master or main branch, fetches updates fr
 # MacOs
 Hide software update notification
 ```
-sudo defaults write /Library/Preferences/com.apple.SoftwareUpdate DisableSoftwareUpdateBadging -bool true && notifyutil -p come.apple.SoftwareUpdate.BadgingCountChanged
+sudo defaults write /Library/Preferences/com.apple.SoftwareUpdate DisableSoftwareUpdateBadging -bool true && notifyutil -p com.apple.SoftwareUpdate.BadgingCountChanged
 ```
